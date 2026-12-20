@@ -2,7 +2,8 @@
 
 晨星 **MStar / MediaTek MSO9385**（芯片代号 `C2P` / `pineapple`）机顶盒 SoC 的 **AArch64 主线 Linux 6.18.y** 开源适配项目，与海思 HiSTB / 国科微共用统一 6.18.y 内核树，支持通用 Debian 13 ARM64 系统与免拆 U 盘一键刷机。
 
-- **固件发布页**：[Releases](https://github.com/HiSilicon-Development/firmware/releases)
+- **完整线刷包**：[Releases](https://github.com/HiSilicon-Development/firmware/releases/latest)
+- **在线升级（APT 软件源）**：[repo](https://github.com/HiSilicon-Development/repo)（`linux-kernel-cm311-3` 与对应头文件包）
 - **源码同步与编译**：[manifest](https://github.com/HiSilicon-Development/manifest) · [build](https://github.com/HiSilicon-Development/build)
 
 ---
